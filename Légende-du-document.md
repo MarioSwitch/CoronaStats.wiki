@@ -1,4 +1,4 @@
-Voici les différentes fonctionnalités du document :
+Voici les différents mots utilisés dans ce document ainsi que leur définition :
 
 _**Page 1 : Données**_
 1. Date : Indique la date des données.
