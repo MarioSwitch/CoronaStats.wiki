@@ -8,4 +8,4 @@ Mise à jour + Recalcul des anciennes données : Tous les 1er (30 jours).
 
 Carte de la vulnérabilité : Tous les jours où elle est modifiée (1-3 jours).
 
-Carte du R0 : Tous les mardis (7 jours).
+Carte du R0 : Toutes les semaines (7 jours).
