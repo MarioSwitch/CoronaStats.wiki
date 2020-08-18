@@ -21,7 +21,7 @@ Voici les différents mots utilisés dans ce document ainsi que leur définition
 
 
 **Partie 3 : Notes & Versions**
-1. Notes : Notes concernant les données affichées à l'écran ainsi que les divers bugs (présentes également dans GitHub, Problème Contenu).
+1. Notes : Notes concernant les données affichées à l'écran ainsi que les divers bugs (présentes également dans GitHub, sous le tag "Problème de données").
 2. Versions : Historique des modifications en fonction des versions du fichier.
 
 
